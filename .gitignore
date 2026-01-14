@@ -1,0 +1,44 @@
+# ==========================================
+# 1. DEPENDENCIAS (NUNCA SUBIR ESTO)
+# ==========================================
+node_modules/
+.pnp
+.pnp.js
+
+# ==========================================
+# 2. PRODUCCIÓN / COMPILACIÓN
+# ==========================================
+# Carpeta donde se genera el sitio listo para subir al servidor
+dist/
+build/
+*.local
+
+# ==========================================
+# 3. VARIABLES DE ENTORNO (SEGURIDAD)
+# ==========================================
+# Aquí es donde guardas la URL de tu API, no debe ser pública
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==========================================
+# 4. LOGS Y TEMPORALES
+# ==========================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.stylelintcache
+
+# ==========================================
+# 5. CONFIGURACIÓN DE EDITORES
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
